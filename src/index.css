@@ -997,6 +997,8 @@ svg {
     gap: 14px;
 }
 
+
+
 .tile {
     display: block;
     position: relative;
@@ -1021,8 +1023,9 @@ svg {
     right: 0;
     bottom: 0;
     padding: 26px 12px 10px;
+    font-size: 16px;
     color: #fff;
-    font-weight: 500;
+    font-weight: 700;
     text-align: left;
     background: linear-gradient(transparent, rgba(14, 22, 58, .88));
 }
@@ -1078,8 +1081,10 @@ svg {
 }
 
 .lb-close {
+    border: none;
     top: calc(env(safe-area-inset-top, 0px) + 14px);
     right: 16px;
+    
 }
 
 .lb-prev {

@@ -7,22 +7,44 @@
 import collegeLogo from './assets/college-logo.png'
 import govtLogo from './assets/govt-logo.png'
 import hero1 from './assets/hero/hero-1.jpg'
-import gallery1 from './assets/gallery/main block.jpeg'
-import gallery2 from './assets/gallery/sports.jpg'
-import gallery3 from './assets/gallery/auditorium.jpg'
-import gallery4 from './assets/gallery/auditorium1.jpg'
-import gallery5 from './assets/gallery/gallery-5.svg'
-import gallery6 from './assets/gallery/gallery-6.svg'
-import gallery7 from './assets/gallery/gallery-7.svg'
-import gallery8 from './assets/gallery/gallery-8.svg'
-import faculty1 from './assets/faculty/faculty-1.svg'
-import faculty2 from './assets/faculty/faculty-2.svg'
-import faculty3 from './assets/faculty/faculty-3.svg'
-import faculty4 from './assets/faculty/faculty-4.svg'
-import faculty5 from './assets/faculty/faculty-5.svg'
-import faculty6 from './assets/faculty/faculty-6.svg'
-import faculty7 from './assets/faculty/faculty-7.svg'
-import faculty8 from './assets/faculty/faculty-8.svg'
+
+import gallery1 from './assets/gallery-photos/gallery1.png'
+import gallery2 from './assets/gallery-photos/gallery2.jpg'
+import gallery3 from './assets/gallery-photos/gallery3.jpg'
+import gallery4 from './assets/gallery-photos/gallery4.jpg'
+import gallery5 from './assets/gallery-photos/gallery5.jpg'
+import gallery6 from './assets/gallery-photos/gallery6.jpg'
+import gallery7 from './assets/gallery-photos/gallery7.jpg'
+import gallery8 from './assets/gallery-photos/gallery8.png'
+import gallery9 from './assets/gallery-photos/gallery9.jpg'
+
+import faculty1 from './assets/faculty-photos/faculty1.png'
+import faculty2 from './assets/faculty-photos/faculty2.jpg'
+import faculty3 from './assets/faculty-photos/faculty3.png'
+import faculty4 from './assets/faculty-photos/faculty4.jpg'
+import faculty5 from './assets/faculty-photos/faculty5.jpg'
+import faculty6 from './assets/faculty-photos/faculty6.png'
+import faculty7 from './assets/faculty-photos/faculty7.jpg'
+import faculty8 from './assets/faculty-photos/faculty8.jpg'
+import faculty9 from './assets/faculty-photos/faculty9.png'
+import faculty10 from './assets/faculty-photos/faculty10.jpg'
+import faculty11 from './assets/faculty-photos/faculty11.jpg'
+import faculty12 from './assets/faculty-photos/faculty12.jpg'
+import faculty13 from './assets/faculty-photos/faculty13.jpg'
+import faculty14 from './assets/faculty-photos/faculty14.jpg'
+import faculty15 from './assets/faculty-photos/faculty15.jpg'
+import faculty16 from './assets/faculty-photos/faculty16.jpg'
+import faculty17 from './assets/faculty-photos/faculty17.jpg'
+import faculty18 from './assets/faculty-photos/faculty18.jpg'
+import faculty19 from './assets/faculty-photos/faculty19.jpg'
+import faculty20 from './assets/faculty-photos/faculty20.jpg'
+import faculty21 from './assets/faculty-photos/faculty21.jpg'
+import faculty22 from './assets/faculty-photos/faculty22.jpg'
+import faculty23 from './assets/faculty-photos/faculty23.jpg'
+import faculty24 from './assets/faculty-photos/faculty24.jpg'
+import faculty25 from './assets/faculty-photos/faculty25.jpg'
+import faculty26 from './assets/faculty-photos/faculty26.jpg'
+import faculty27 from './assets/faculty-photos/faculty27.jpg'
 
 /* ---------- 1. College details ---------- */
 export const COLLEGE = {
@@ -65,14 +87,15 @@ export const HERO_SLIDES = [
 
 /* ---------- Gallery (SAMPLE images) ---------- */
 export const GALLERY = [
-	{ image: gallery1, caption: 'Main block' },
-	{ image: gallery2, caption: 'Library' },
-	{ image: gallery3, caption: 'Computer lab' },
-	{ image: gallery4, caption: 'Classroom' },
-	{ image: gallery5, caption: 'Sports ground' },
-	{ image: gallery6, caption: 'Annual day' },
-	{ image: gallery7, caption: 'Campus avenue' },
-	{ image: gallery8, caption: 'Main gate' },
+    { image: gallery1, caption: 'Main block' },
+    { image: gallery2, caption: 'College kabaddi team' },
+    { image: gallery3, caption: 'Men’s volleyball tournament' },
+    { image: gallery4, caption: 'Industrial visit to Puducherry' },
+    { image: gallery5, caption: 'Industrial visit presentation' },
+    { image: gallery6, caption: 'College event in the main hall' },
+    { image: gallery7, caption: 'Student assembly' },
+    { image: gallery8, caption: 'Social Justice Day pledge' },
+    { image: gallery9, caption: 'Classroom pledge' },
 ]
 
 /* ---------- 3. Menu ---------- */
@@ -82,7 +105,6 @@ export const NAV_LINKS = [
 	{ label: 'Faculty', href: '/faculty' },
 	{ label: 'Campus', href: '/campus' },
 	{ label: 'Gallery', href: '/gallery' },
-	{ label: 'Events', href: '/events' },
 	{ label: 'Contact', href: '/contact' },
 ]
 
@@ -186,15 +208,35 @@ export const PROGRAMMES = [
    photo: the college site has only one real photo (the Principal). Replace
    each placeholder with the real photo. See README.md. */
 export const FACULTY = [
-	{ name: 'Dr. S. Kalavathi', degree: 'M.A., M.Phil., Ph.D.', role: 'Principal', department: 'Sociology', photo: faculty1 },
-	{ name: 'Dr. R. Morris Joy', degree: 'M.A., Ph.D., NET', role: 'HOD', department: 'Tamil', photo: faculty2 },
-	{ name: 'Prof. M. Kumarasami', degree: 'M.A., M.Phil., (Ph.D.), NET', role: 'HOD', department: 'Historical Studies', photo: faculty3 },
-	{ name: 'Dr. K. Kathiravan', degree: 'M.A., M.Phil., Ph.D.', role: 'Guest Lecturer', department: 'Tamil', photo: faculty4 },
-	{ name: 'Dr. M. Veni', degree: 'M.Com., MBA., M.Phil., Ph.D.', role: 'HOD and Guest Lecturer', department: 'Commerce', photo: faculty5 },
-	{ name: 'Dr. E. Elumalai', degree: 'M.A., M.Phil., Ph.D., SET', role: 'Guest Lecturer', department: 'Tamil', photo: faculty6 },
-	{ name: 'Dr. V. Senthil Kumar', degree: 'M.C.A., M.Sc., Ph.D., NET', role: 'Guest Lecturer', department: 'BCA', photo: faculty7 },
-	{ name: 'Mrs. D.K. Priya', degree: 'M.C.A., M.Phil., (Ph.D.), SET', role: 'HOD and Guest Lecturer', department: 'BCA', photo: faculty8 },
+  { name: 'Dr. S. KALAVATHI', degree: 'M.A., M.Phil., Ph.D.', role: 'Principal', department: 'Sociology', photo: faculty1 },
+  { name: 'Dr. R. Morris Joy', degree: 'M.A., Ph.D., UGC-NET', role: 'Associate Professor & Head', department: 'Tamil', photo: faculty2 },
+  { name: 'Mr. M. Kumarasami', degree: 'M.A., M.Phil., (Ph.D.), UGC-NET', role: 'Assistant Professor & Head', department: 'Historical Studies', photo: faculty3 },
+  { name: 'Dr. K. KATHIRAVAN', degree: 'M.A., M.Phil., Ph.D.', role: 'Guest Lecturer', department: 'Tamil', photo: faculty4 },
+  { name: 'Dr. M. VENI', degree: 'M.Com., MBA, M.Phil., Ph.D.', role: 'Guest Lecturer & Head', department: 'Commerce', photo: faculty5 },
+  { name: 'Dr. E. Elumalai', degree: 'M.A. (Tamil), M.A. (Edu.), D.T.Ed., Ph.D., TN-SET', role: 'Guest Lecturer', department: 'Tamil', photo: faculty6 },
+  { name: 'Dr. V. SENTHIL KUMAR', degree: 'M.C.A., M.Sc., Ph.D., UGC-NET', role: 'Guest Lecturer', department: 'BCA', photo: faculty7 },
+  { name: 'Mrs. D.K. PRIYA', degree: 'M.C.A., M.Phil., (Ph.D.), TN-SET', role: 'Guest Lecturer & Head', department: 'BCA', photo: faculty8 },
+  { name: 'Dr. T. SHAKILA', degree: 'M.Com., M.Phil., B.Ed., Ph.D.', role: 'Guest Lecturer', department: 'B.Com (Computer Applications)', photo: faculty9 },
+  { name: 'Dr. M. NEHRU', degree: 'M.Com., M.Phil., Ph.D.', role: 'Guest Lecturer & Head', department: 'Commerce', photo: faculty10 },
+  { name: 'Dr. P. PACKIALEKSHMI', degree: 'M.A., M.Phil., M.Ed., Ph.D., B.L.Sc., M.L.Sc. (Pursuing), UGC-NET', role: 'Guest Lecturer', department: 'Tamil', photo: faculty11 },
+  { name: 'Dr. V. AMIRTHALINGAM', degree: 'M.A., M.Phil., Ph.D., UGC-NET', role: 'Guest Lecturer', department: 'Tamil', photo: faculty12 },
+  { name: 'Dr. T. CHAIRMAKKANI', degree: 'M.A., M.Phil., B.Ed., Ph.D., UGC-NET & JRT', role: 'Guest Lecturer', department: 'Tamil', photo: faculty13 },
+  { name: 'Dr. R. DEVI', degree: 'M.A., M.Phil., B.Ed., Ph.D., UGC-NET & JRT', role: 'Guest Lecturer', department: 'Tamil', photo: faculty14 },
+  { name: 'Mrs. K. THANGAMARI', degree: 'M.C.A., M.Phil.', role: 'Guest Lecturer', department: 'BCA', photo: faculty15 },
+  { name: 'Dr. S. SATHIYA', degree: 'M.Com., M.Phil., Ph.D.', role: 'Guest Lecturer', department: 'Commerce', photo: faculty16 },
+  { name: 'Mr. M. ISAKI KARTHIK', degree: 'M.A., UGC-NET', role: 'Guest Lecturer', department: 'English', photo: faculty17 },
+  { name: 'Mrs. N. GEETHA', degree: 'M.Com., M.Phil., (Ph.D.)', role: 'Guest Lecturer & Head', department: 'Commerce', photo: faculty18 },
+  { name: 'Dr. K. VIJAYAKUMARI', degree: 'M.A., M.Phil., B.Ed., Ph.D.', role: 'Guest Lecturer', department: 'Historical Studies', photo: faculty19 },
+  { name: 'Mr. M. SURAJ', degree: 'M.A., M.Phil., B.Ed., UGC-NET, TN-SET', role: 'Guest Lecturer', department: 'Historical Studies', photo: faculty20 },
+  { name: 'Dr. G. SUBASHCHANDIRABOSE', degree: 'M.Com., M.Phil., Ph.D., D.T.Ed., TN-SET', role: 'Guest Lecturer', department: 'Commerce', photo: faculty21 },
+  { name: 'Mrs. K. CHITRA', degree: 'M.Com., M.Ed., (Ph.D.)', role: 'Guest Lecturer', department: 'Commerce', photo: faculty22 },
+  { name: 'Dr. V. JAYAKANNAN', degree: 'M.A., M.Phil., Ph.D., MLISC, TPT., TN-SET, UGC-NET', role: 'Guest Lecturer', department: 'Tamil', photo: faculty23 },
+  { name: 'Mrs. S. AGILA', degree: 'M.A., B.Ed.', role: 'Guest Lecturer', department: 'English', photo: faculty24 },
+  { name: 'Dr. M.K. KALPANA', degree: 'M.C.A., B.Ed. (S.E.), Ph.D.', role: 'Guest Lecturer', department: 'BCA', photo: faculty25 },
+  { name: 'Dr. M. TAMIL SELVAN', degree: 'M.A., B.Ed., M.Phil., Ph.D.', role: 'Guest Lecturer', department: 'Tamil', photo: faculty26 },
+  { name: 'Mr. E. RAMAKRISHNAN', degree: 'M.Com., M.Phil., (Ph.D.)', role: 'Guest Lecturer', department: 'Commerce', photo: faculty27 },
 ]
+
 
 /* ---------- 9. Campus facilities (listed on the college website) ---------- */
 export const FACILITIES = [
@@ -207,9 +249,3 @@ export const FACILITIES = [
 	
 ]
 
-/* ---------- 10. Events (SAMPLE: the college site lists only Sports Day 2024) ---------- */
-export const EVENTS = [
-	{ day: '24', month: 'Oct', title: 'Sports day', text: 'Track and field events and team games between departments.' },
-	{ day: '12', month: 'Nov', title: 'Tamil literary association function', text: 'Speeches, poetry and a debate. Open to all students.' },
-	{ day: '19', month: 'Dec', title: 'Annual day', text: 'Prize distribution and cultural programmes.' },
-]

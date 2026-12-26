@@ -8,8 +8,9 @@ export default function Programmes() {
 	const [index, setIndex] = useState(0)
 	const p = PROGRAMMES[index]
 	const groups = [...new Set(PROGRAMMES.map((x) => x.group))]
-	const hod = p.department && FACULTY.find((f) => f.department === p.department && /HOD/.test(f.role))
-
+	const hod = p.department && FACULTY.find((f) => f.department === p.department && /HOD/.test(f.role))//this is a Regular Expression (Regex).
+	console.log(hod);
+	
 	return (
 		<section className="section" id="programmes">
 			<div className="wrap">

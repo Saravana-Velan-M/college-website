@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { NOTICES, QUICK_LINKS } from '../data'
-import { placeholderClick } from '../utils'
+
 
 export default function Notices() {
 	return (
@@ -19,15 +19,13 @@ export default function Notices() {
 									<small>{n.month}</small>
 								</div>
 								<div className="item">
-									<a href="#" onClick={placeholderClick}>{n.title}</a>
+									<a>{n.title}</a>
 									<span className="tag">{n.tag}</span>
 								</div>
 							</li>
 						))}
 					</ol>
-					<footer>
-						{/* <a href="#" onClick={placeholderClick}>See all notices</a> */}
-					</footer>
+					
 				</aside>
 
 				<nav aria-label="Quick links">
@@ -41,7 +39,7 @@ export default function Notices() {
 										<small>{q.text}</small>
 									</a>
 								) : q.href === '#' ? (
-									<a href={q.href} onClick={placeholderClick}>
+									<a>
 										<b>{q.title}</b>
 										<small>{q.text}</small>
 									</a>

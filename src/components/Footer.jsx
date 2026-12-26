@@ -12,7 +12,9 @@ export default function Footer() {
             <p>{COLLEGE.address}</p>
             <p>
               {COLLEGE.phones.map((p, i) => (
-                <span key={p}>{i > 0 ? ', ' : ''}<a href={telHref(p)}>{p}</a></span>
+                <span key={p}>{i > 0 ? ', ' : ''}
+				<a href={telHref(p)}>{p}</a>
+				</span>
               ))}
             </p>
             <p className="kural-foot" lang="ta">கற்க கசடறக் கற்பவை கற்றபின்<br/>நிற்க அதற்குத் தக <span>திருக்குறள் 391</span></p>

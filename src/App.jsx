@@ -9,7 +9,6 @@ import Programmes from './components/Programmes'
 import Faculty from './components/Faculty'
 import Campus from './components/Campus'
 import Gallery from './components/Gallery'
-import Events from './components/Events'
 import Contact from './components/Contact'
 
 export default function App() {
@@ -26,7 +25,7 @@ export default function App() {
 				<Route path="faculty" element={<Faculty />} />
 				<Route path="campus" element={<Campus />} />
 				<Route path="gallery" element={<Gallery />} />
-				<Route path="events" element={<Events />} />
+				
 				<Route path="contact" element={<Contact />} />
 			</Route>
 		</Routes>

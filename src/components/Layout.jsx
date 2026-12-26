@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
-import DraftBanner from './DraftBanner'
 import TopBar from './TopBar'
 import Header from './Header'
 import Footer from './Footer'
@@ -17,8 +16,7 @@ export default function Layout() {
 
 	return (
 		<>
-			{/* <a className="skip" href="#main">Skip to main content</a> */}
-			{/* <DraftBanner /> */}
+			
 			<TopBar />	
 			<Header />
 			<main id="main">

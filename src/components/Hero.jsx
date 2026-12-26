@@ -5,9 +5,7 @@ import { COLLEGE, HERO_SLIDES } from '../data'
 export default function Hero() {
 
 	return (
-		<section
-			className="hero"
-		>
+		<section className="hero" >
 			<div className="slides" >
 				{HERO_SLIDES.map((s) => (
 					<figure
